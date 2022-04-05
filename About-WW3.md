@@ -92,3 +92,5 @@ Adds method to output boundary conditions to a rotated lat/lon grid.
 * 7.12: Improve NetCDF gridded output for CF compliance.
 * 7.13: Major code clean up including removing support for NetCDFv3, making NC4 the default, 
       making F90 the default (removing the DUM option), removal of compiler directive.
+* 7.14: Changed from WW3 preprocessor and ftn source code directory to using CPP preprocessors and
+        src for the source code directory
