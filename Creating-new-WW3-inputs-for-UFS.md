@@ -61,7 +61,7 @@ Remove your "workdir" and clean up any updates to createmoddefs/creategridfiles.
 
 # Run UFS regression tests 
 
-Don't forget to point to your new files in your rt.sh while testing your new updates. Address issues as they arrise and when creating a PR to UFS, make sure to mark in the PR template that you have new input data. 
+Don't forget to point to your new files in your rt.sh for the INPUTDATA_ROOT_WW3 while testing your new updates. Address issues as they arrise and when creating a PR to UFS, make sure to mark in the PR template that you have new input data. 
 
 
 
