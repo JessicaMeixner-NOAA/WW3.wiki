@@ -28,6 +28,7 @@ INPUTDATA_ROOT_WW3 contains
  createmoddefs contains
 * creategridfiles.sh a shell script that is used to create new mod_defs 
 * ww3_grid.inp.${grid} input files 
+* ${grid}.msh mesh files for unstructured grids. 
 
 
 # Update ww3_grid.inp files as needed in createmoddefs
@@ -41,13 +42,17 @@ The mod_defs are created by the ww3_grid.inp files in createmoddefs.  Update the
 
 To create new mod_defs, you will use the creategridfiles.sh file.    You will need to update a few variables at the top of the script: 
 
-`#export UFSMODELDIR=<pathto>/ufs-weather-model`
-`#export OUTDIR=<pathtoinputdata>/WW3_input_data`
-`#export SRCDIR=<pathtoinputdata>/WW3_input_data/createmoddefs`
-`#export WORKDIR=<pathtoworkdir>/workdir` 
+```
+#export UFSMODELDIR=<pathto>/ufs-weather-model
+#export OUTDIR=<pathtoinputdata>/WW3_input_data
+#export SRCDIR=<pathtoinputdata>/WW3_input_data/createmoddefs
+#export WORKDIR=<pathtoworkdir>/workdir 
+```
 
 Note in these the OUTDIR is the path to where you copied the INPUTDATA_ROOT_WW3 in your local space. 
 WORKDIR is your working directory where intermediate files are saved and log files from the various ww3_grid exes are stored.  The UFSMODELDIR is a path to your clone of UFS that you would like to use.  Note if you need to update WW3, it should be updated in this path. 
+
+Once these are updated run the creategridfiles.sh executable. 
 
 
 # Clean up 
